@@ -1,0 +1,5 @@
+{
+  "name": "Truss Studio Pro",
+  "description": "A professional-grade 2D Finite Element Analysis (FEA) web application for solving truss structures. Features real-time visualization, force analysis, and displacement modeling.",
+  "requestFramePermissions": []
+}
